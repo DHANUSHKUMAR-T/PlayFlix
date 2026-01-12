@@ -1,0 +1,36 @@
+<svg
+  width="120"
+  height="180"
+  viewBox="0 0 120 180"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Background (optional, remove if needed) -->
+  <rect width="120" height="180" fill="black"/>
+
+  <!-- Stylized S -->
+  <path
+    d="
+      M80 20
+      C40 20, 40 60, 80 60
+      C120 60, 120 120, 80 120
+      C40 120, 40 160, 80 160
+    "
+    fill="none"
+    stroke="#E50914"
+    stroke-width="22"
+    stroke-linecap="square"
+  />
+
+  <!-- Inner highlight (Netflix-style depth) -->
+  <path
+    d="
+      M80 20
+      C45 20, 45 60, 80 60
+      C115 60, 115 120, 80 120
+      C45 120, 45 160, 80 160
+    "
+    fill="none"
+    stroke="#B20710"
+    stroke-width="6"
+  />
+</svg>
